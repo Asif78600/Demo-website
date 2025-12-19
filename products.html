@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>All products — ShopX</title>
+  <link rel="stylesheet" href="/assets/styles.css"/>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="/">ShopX</a>
+    <nav class="menu">
+      <a href="/products.html" class="active">All Products</a>
+      <a href="/cart.html">Cart <span id="cart-count" class="badge">0</span></a>
+    </nav>
+  </div>
+  <div class="searchbar container">
+    <input id="search-input" type="text" placeholder="Search for products…"/>
+    <button id="search-btn">Search</button>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Products</h1>
+  <div class="filters">
+    <select id="category">
+      <option value="">All categories</option>
+      <option value="electronics">Electronics</option>
+      <option value="fashion">Fashion</option>
+      <option value="beauty">Beauty</option>
+      <option value="home">Home</option>
+    </select>
+    <select id="sort">
+      <option value="">Sort by</option>
+      <option value="price-asc">Price: Low to High</option>
+      <option value="price-desc">Price: High to Low</option>
+      <option value="rating-desc">Rating: High to Low</option>
+    </select>
+    <button id="apply-filters">Apply</button>
+  </div>
+
+  <div id="products-grid" class="product-grid"></div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h4>ShopX</h4>
+      <p>Simple JAMstack store inspired by Daraz.</p>
+    </div>
+    <div>
+      <h4>Pages</h4>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/cart.html">Cart</a></li>
+        <li><a href="/checkout.html">Checkout</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Help</h4>
+      <p>FAQ & Returns — Coming soon</p>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/app.js"></script>
+<script>
+  updateCartCount();
+  wireSearchRedirect();
+  const urlParams = new URLSearchParams(location.search);
+  const tag = urlParams.get('tag');
+  loadProducts({
+    mountId: 'products-grid',
+    filterTag: tag
+  });
+
+  document.getElementById('apply-filters').addEventListener('click', () => {
+    const category = document.getElementById('category').value;
+    const sort = document.getElementById('sort').value;
+    loadProducts({
+      mountId: 'products-grid',
+      category,
+      sort
+    });
+  });
+</script>
+</body>
+</html>
+

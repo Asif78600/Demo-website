@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Checkout — ShopX</title>
+  <link rel="stylesheet" href="/assets/styles.css"/>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="/">ShopX</a>
+    <nav class="menu">
+      <a href="/products.html">All Products</a>
+      <a href="/cart.html">Cart <span id="cart-count" class="badge">0</span></a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Checkout</h1>
+  <div class="checkout-grid">
+    <form id="checkout-form" class="card">
+      <h3>Shipping details</h3>
+      <label>Full name<input type="text" required/></label>
+      <label>Phone<input type="tel" required/></label>
+      <label>Address<input type="text" required/></label>
+      <label>City<input type="text" required/></label>
+      <label>Postal code<input type="text" required/></label>
+
+      <h3>Payment</h3>
+      <label>Payment method
+        <select required>
+          <option value="cod">Cash on delivery</option>
+          <option value="card">Card (demo)</option>
+          <option value="bkash">bKash (demo)</option>
+        </select>
+      </label>
+      <button class="btn" type="submit">Place order</button>
+      <p class="muted">Note: This is a demo checkout (no actual charges).</p>
+    </form>
+
+    <div class="card">
+      <h3>Order summary</h3>
+      <div id="order-summary"></div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><h4>ShopX</h4><p>Replace this with your payment provider later.</p></div>
+    <div><h4>Security</h4><p>Never store card data client-side in production.</p></div>
+  </div>
+</footer>
+
+<script src="/assets/app.js"></script>
+<script>
+  updateCartCount();
+  renderCheckoutSummary('order-summary');
+
+  document.getElementById('checkout-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    alert('Order placed! (Demo)');
+    localStorage.removeItem('shopx_cart');
+    window.location.href = '/';
+  });
+</script>
+</body>
+</html>
+

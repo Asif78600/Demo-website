@@ -1,0 +1,113 @@
+[
+  {
+    "id": 1,
+    "title": "Samsung Galaxy A14 4G",
+    "brand": "Samsung",
+    "category": "electronics",
+    "price": 19999,
+    "rating": 4.4,
+    "tags": ["deal", "free-delivery"],
+    "images": ["https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=1200&auto=format&fit=crop"],
+    "description": "Reliable performance, big battery, and smooth display for everyday use."
+  },
+  {
+    "id": 2,
+    "title": "Men’s Cotton T-Shirt",
+    "brand": "Local Brand",
+    "category": "fashion",
+    "price": 599,
+    "rating": 4.2,
+    "tags": ["deal"],
+    "images": ["https://images.unsplash.com/photo-1520975919535-0d53273e93fd?q=80&w=1200&auto=format&fit=crop"],
+    "description": "Soft, breathable cotton tee — perfect for daily wear."
+  },
+  {
+    "id": 3,
+    "title": "Wireless Earbuds",
+    "brand": "SoundX",
+    "category": "electronics",
+    "price": 2999,
+    "rating": 4.0,
+    "tags": [],
+    "images": ["https://images.unsplash.com/photo-1585386959984-a41552231616?q=80&w=1200&auto=format&fit=crop"],
+    "description": "Clear audio and long battery life with compact charging case."
+  },
+  {
+    "id": 4,
+    "title": "Matte Lipstick",
+    "brand": "BeautyCo",
+    "category": "beauty",
+    "price": 899,
+    "rating": 4.5,
+    "tags": ["free-delivery"],
+    "images": ["https://images.unsplash.com/photo-1589156280158-cfecf0b39b3b?q=80&w=1200&auto=format&fit=crop"],
+    "description": "Highly pigmented matte lipstick in multiple shades."
+  },
+  {
+    "id": 5,
+    "title": "Non-stick Frying Pan 28cm",
+    "brand": "HomeChef",
+    "category": "home",
+    "price": 1699,
+    "rating": 4.3,
+    "tags": [],
+    "images": ["https://images.unsplash.com/photo-1519167758481-83f59eeb2f39?q=80&w=1200&auto=format&fit=crop"],
+    "description": "Durable non-stick pan for everyday cooking with easy clean surface."
+  },
+  {
+    "id": 6,
+    "title": "Women’s Kurti",
+    "brand": "Boutique BD",
+    "category": "fashion",
+    "price": 1299,
+    "rating": 4.1,
+    "tags": ["deal"],
+    "images": ["https://images.unsplash.com/photo-1617127365659-c47fa8640c36?q=80&w=1200&auto=format&fit=crop"],
+    "description": "Elegant kurti with breathable fabric, ideal for casual and festive wear."
+  },
+  {
+    "id": 7,
+    "title": "Smart LED TV 43\"",
+    "brand": "VisionPro",
+    "category": "electronics",
+    "price": 38999,
+    "rating": 4.6,
+    "tags": ["free-delivery"],
+    "images": ["https://images.unsplash.com/photo-1593359677879-430b88b10484?q=80&w=1200&auto=format&fit=crop"],
+    "description": "Full HD smart TV with vibrant colors and popular streaming apps."
+  },
+  {
+    "id": 8,
+    "title": "Ceramic Coffee Mug",
+    "brand": "HomeCraft",
+    "category": "home",
+    "price": 299,
+    "rating": 4.0,
+    "tags": [],
+    "images": ["https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?q=80&w=1200&auto=format&fit=crop"],
+    "description": "Minimal ceramic mug for your daily coffee ritual."
+  },
+  {
+    "id": 9,
+    "title": "Backpack 25L",
+    "brand": "TrailX",
+    "category": "fashion",
+    "price": 2199,
+    "rating": 4.3,
+    "tags": ["deal"],
+    "images": ["https://images.unsplash.com/photo-1520975919535-0d53273e93fd?q=80&w=1200&auto=format&fit=crop"],
+    "description": "Durable, water-resistant backpack with multiple compartments."
+  },
+  {
+    "id": 10,
+    "title": "Face Wash (Oil Control)",
+    "brand": "Glow BD",
+    "category": "beauty",
+    "price": 399,
+    "rating": 4.2,
+    "tags": [],
+    "images": ["https://images.unsplash.com/photo-1611930022073-b38b0ae1f2fc?q=80&w=1200&auto=format&fit=crop"],
+    "description": "Gentle yet effective daily face wash for clearer skin."
+  }
+]
+

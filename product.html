@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product — ShopX</title>
+  <link rel="stylesheet" href="/assets/styles.css"/>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="/">ShopX</a>
+    <nav class="menu">
+      <a href="/products.html">All Products</a>
+      <a href="/cart.html">Cart <span id="cart-count" class="badge">0</span></a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <div id="product-detail" class="product-detail"></div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><h4>ShopX</h4><p>Static product pages driven by JSON.</p></div>
+    <div><h4>Pages</h4><ul><li><a href="/">Home</a></li><li><a href="/products.html">Products</a></li></ul></div>
+    <div><h4>Contact</h4><p>support@shopx.local</p></div>
+  </div>
+</footer>
+
+<script src="/assets/app.js"></script>
+<script>
+  updateCartCount();
+  const params = new URLSearchParams(location.search);
+  const id = params.get('id');
+  renderProductDetail(id, 'product-detail');
+</script>
+</body>
+</html>
+

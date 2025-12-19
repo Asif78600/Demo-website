@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ShopX — Your online marketplace</title>
+  <link rel="stylesheet" href="/assets/styles.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="/">ShopX</a>
+      <nav class="menu">
+        <a href="/products.html">All Products</a>
+        <a href="/cart.html">Cart <span id="cart-count" class="badge">0</span></a>
+      </nav>
+    </div>
+    <div class="searchbar container">
+      <input id="search-input" type="text" placeholder="Search for products…"/>
+      <button id="search-btn">Search</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <h1>Bangladesh’s trusted marketplace</h1>
+      <p>Discover deals across electronics, fashion, beauty, and home essentials.</p>
+      <a class="btn" href="/products.html">Shop now</a>
+    </div>
+  </section>
+
+  <section class="container grid-3">
+    <div class="card">
+      <h3>Flash Deals</h3>
+      <p>Limited-time discounts on top brands.</p>
+      <a class="link" href="/products.html?tag=deal">View deals</a>
+    </div>
+    <div class="card">
+      <h3>Top Categories</h3>
+      <p>Electronics, Fashion, Beauty, Home & more.</p>
+      <a class="link" href="/products.html">Browse</a>
+    </div>
+    <div class="card">
+      <h3>Free Delivery</h3>
+      <p>On selected items across Dhaka city.</p>
+      <a class="link" href="/products.html?tag=free-delivery">Learn more</a>
+    </div>
+  </section>
+
+  <section class="container">
+    <h2>Featured products</h2>
+    <div id="featured-grid" class="product-grid"></div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>ShopX</h4>
+        <p>Built for speed and simplicity. Deployed on Netlify.</p>
+      </div>
+      <div>
+        <h4>Links</h4>
+        <ul>
+          <li><a href="/products.html">Products</a></li>
+          <li><a href="/cart.html">Cart</a></li>
+          <li><a href="/checkout.html">Checkout</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <p>Email: support@shopx.local</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/app.js"></script>
+  <script>
+    // Load featured products (first 8)
+    loadProducts({ limit: 8, mountId: 'featured-grid' });
+    updateCartCount();
+    wireSearchRedirect();
+  </script>
+</body>
+</html>
+

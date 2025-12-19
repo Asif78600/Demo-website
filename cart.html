@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your cart — ShopX</title>
+  <link rel="stylesheet" href="/assets/styles.css"/>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="/">ShopX</a>
+    <nav class="menu">
+      <a href="/products.html">All Products</a>
+      <a href="/cart.html" class="active">Cart <span id="cart-count" class="badge">0</span></a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Your cart</h1>
+  <div id="cart-items" class="cart-items"></div>
+  <div id="cart-summary" class="cart-summary"></div>
+  <div class="cart-actions">
+    <a class="btn btn-secondary" href="/products.html">Continue shopping</a>
+    <a class="btn" href="/checkout.html">Proceed to checkout</a>
+    <button class="btn btn-danger" id="clear-cart">Clear cart</button>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div><h4>ShopX</h4><p>LocalStorage cart with quantity controls.</p></div>
+    <div><h4>Help</h4><p>Need assistance? Email support.</p></div>
+    <div><h4>Secure</h4><p>Client-side demo — integrate payments server-side.</p></div>
+  </div>
+</footer>
+
+<script src="/assets/app.js"></script>
+<script>
+  updateCartCount();
+  renderCart('cart-items', 'cart-summary');
+
+  document.getElementById('clear-cart').addEventListener('click', () => {
+    localStorage.removeItem('shopx_cart');
+    renderCart('cart-items', 'cart-summary');
+    updateCartCount();
+  });
+</script>
+</body>
+</html>
+
